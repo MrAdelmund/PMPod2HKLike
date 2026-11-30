@@ -211,7 +211,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -741,7 +741,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -845,7 +845,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -1941,7 +1941,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -2676,7 +2676,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3474,7 +3474,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -3885,7 +3885,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4295,7 +4295,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -5272,7 +5272,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -6851,7 +6851,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -8230,7 +8230,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -8503,7 +8503,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -8984,7 +8984,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -10155,7 +10155,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -10412,7 +10412,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -10497,7 +10497,7 @@ GameObject:
   - component: {fileID: 706705173}
   - component: {fileID: 706705175}
   - component: {fileID: 706705174}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: health2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12789,7 +12789,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 6634019272273018891, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -13334,7 +13334,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -13607,7 +13607,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -14806,7 +14806,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -16666,7 +16666,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -17186,7 +17186,7 @@ GameObject:
   - component: {fileID: 1114880559}
   - component: {fileID: 1114880561}
   - component: {fileID: 1114880560}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Health
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17261,7 +17261,7 @@ GameObject:
   - component: {fileID: 1124227857}
   - component: {fileID: 1124227859}
   - component: {fileID: 1124227858}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Health3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -17599,7 +17599,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -17934,7 +17934,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18431,7 +18431,7 @@ Transform:
   m_GameObject: {fileID: 1147205156}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 176.47, y: 6.2, z: 0}
+  m_LocalPosition: {x: 153.4, y: 13.14, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -18717,7 +18717,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -20458,7 +20458,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -20549,7 +20549,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -20731,7 +20731,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -21458,7 +21458,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -21792,7 +21792,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -26266,7 +26266,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -27735,7 +27735,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -28974,7 +28974,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -31469,7 +31469,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -32077,7 +32077,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -33058,7 +33058,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -3113343300741926186, guid: 1edfbd9e38d603246bc31731620f63d6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -33729,7 +33729,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -34135,7 +34135,7 @@ GameObject:
   - component: {fileID: 2122890694}
   - component: {fileID: 2122890693}
   - component: {fileID: 2122890692}
-  m_Layer: 5
+  m_Layer: 3
   m_Name: Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -34411,7 +34411,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.1
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 1
@@ -35230,6 +35230,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2064476736053706725, guid: a85bafc12dcbe19428639032ff4270bf, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.000015294
+      objectReference: {fileID: 0}
+    - target: {fileID: 2064476736053706725, guid: a85bafc12dcbe19428639032ff4270bf, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -0.00051355
+      objectReference: {fileID: 0}
     - target: {fileID: 4203662789275080974, guid: a85bafc12dcbe19428639032ff4270bf, type: 3}
       propertyPath: m_Name
       value: Pause menu
