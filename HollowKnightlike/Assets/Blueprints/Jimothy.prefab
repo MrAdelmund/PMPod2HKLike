@@ -353,10 +353,9 @@ MonoBehaviour:
   Shot2: {fileID: -4118933481114962875, guid: 08f4344ee5475db40995d284c78ecb67, type: 3}
   Shot1: {fileID: 4126342355772567802, guid: 08f4344ee5475db40995d284c78ecb67, type: 3}
   Shot0: {fileID: -4158829823709478852, guid: 08f4344ee5475db40995d284c78ecb67, type: 3}
-  throwSpeed: 15
-  offset: {x: 0, y: 0, z: 0}
-  Spinner: {fileID: 0}
-  rangeAttack: {fileID: 0}
+  attackSpeed: 5
+  Spinner: {fileID: 8294882479957003674, guid: e52593975a929934ab8cc87a316ad4c8, type: 3}
+  rangeAttack: {fileID: 8294882479957003674, guid: e52593975a929934ab8cc87a316ad4c8, type: 3}
 --- !u!114 &854502536641505564
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -369,7 +368,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: 54ae6d0fdcc490e4d804165533687a0c, type: 3}
+  m_Actions: {fileID: -944628639613478452, guid: 0b303b6ffcbcdc94d81c309795ffc70d, type: 3}
   m_NotificationBehavior: 0
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
