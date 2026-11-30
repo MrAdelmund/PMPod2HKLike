@@ -19226,6 +19226,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1680673318}
     - target: {fileID: 3008555867895297053, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: attackSpeed
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3008555867895297053, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: rangeAttack
       value: 
       objectReference: {fileID: 862333831}
