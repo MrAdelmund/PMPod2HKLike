@@ -27,7 +27,8 @@ public class Pause : MonoBehaviour
     public void Resume()
     {
         Time.timeScale = 1;
-        GetComponent<Canvas>().enabled = false;
+        GetComponent<Canvas>().enabled = false; //This doesn't work on specifically scene "LevelTwo", none of the buttone can be pressed
+        //More likely a unity issue rather than a coding issue, as it works on the tutorial level "basicArea"
     }
 
     public void Restart()

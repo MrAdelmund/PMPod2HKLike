@@ -17532,8 +17532,8 @@ Transform:
   m_GameObject: {fileID: 2029909384}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 45.85, y: 60.55, z: 0}
-  m_LocalScale: {x: -69.1304, y: 90.58252, z: 1}
+  m_LocalPosition: {x: 141.8437, y: 7.0007, z: 0}
+  m_LocalScale: {x: -3.3594, y: 3.3606114, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -19213,6 +19213,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Jimothy
       objectReference: {fileID: 0}
+    - target: {fileID: 854502536641505564, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: m_Actions
+      value: 
+      objectReference: {fileID: -944628639613478452, guid: 0b303b6ffcbcdc94d81c309795ffc70d, type: 3}
     - target: {fileID: 3008555867895297053, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: Spinner
       value: 
