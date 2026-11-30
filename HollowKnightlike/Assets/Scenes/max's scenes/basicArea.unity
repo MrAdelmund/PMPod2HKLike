@@ -19209,6 +19209,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 411358186584901094, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: attackRange
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 746884817922235492, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: m_Name
       value: Jimothy
@@ -19245,6 +19249,22 @@ PrefabInstance:
       propertyPath: ImageHealth3
       value: 
       objectReference: {fileID: 771839595}
+    - target: {fileID: 7590758686862317082, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: m_LocalScale.x
+      value: -0.12379301
+      objectReference: {fileID: 0}
+    - target: {fileID: 7590758686862317082, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.14252189
+      objectReference: {fileID: 0}
+    - target: {fileID: 7590758686862317082, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.7972
+      objectReference: {fileID: 0}
+    - target: {fileID: 7590758686862317082, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.2018
+      objectReference: {fileID: 0}
     - target: {fileID: 7806568176828887342, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: m_LocalPosition.x
       value: -15.7
