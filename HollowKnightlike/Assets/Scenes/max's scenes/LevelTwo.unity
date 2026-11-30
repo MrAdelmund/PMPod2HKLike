@@ -19640,9 +19640,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayersHealth
   ydeath: -40
   customCoordinates: {x: -15, y: -4}
-  ImageHealth1: {fileID: 0}
-  ImageHealth2: {fileID: 0}
-  ImageHealth3: {fileID: 0}
+  ImageHealth1: {fileID: 1114880560}
+  ImageHealth2: {fileID: 706705174}
+  ImageHealth3: {fileID: 1124227858}
   HealthFull: {fileID: 4197606196651542819, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
   Health2: {fileID: 6818433322602508778, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
   Health1: {fileID: 5976427193542175618, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
@@ -35834,7 +35834,7 @@ GameObject:
   - component: {fileID: 2080146029}
   m_Layer: 4
   m_Name: Hit
-  m_TagString: enemy
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -35970,7 +35970,7 @@ Transform:
   m_GameObject: {fileID: 2080146028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 178.94, y: 10.66, z: 0}
+  m_LocalPosition: {x: 180.35, y: 11.18, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -37455,8 +37455,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShoot
   bullet: {fileID: 2080146028}
   bulletSpeed: 0
-  attackTime: 0.75
-  windupTime: 3
+  attackTime: 0.5
+  windupTime: 0.1
+  shotTime: 3
   shootTriggerDistance: 2
   firePoint: {fileID: 382220992}
   anim: {fileID: 2147312628}
