@@ -19213,6 +19213,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Jimothy
       objectReference: {fileID: 0}
+    - target: {fileID: 854502536641505564, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: m_Actions
+      value: 
+      objectReference: {fileID: -944628639613478452, guid: 723fb103b4ad0624eb32ee9b86ea7a2e, type: 3}
     - target: {fileID: 3008555867895297053, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: Spinner
       value: 
@@ -19221,6 +19225,10 @@ PrefabInstance:
       propertyPath: ImageShotCD
       value: 
       objectReference: {fileID: 1680673318}
+    - target: {fileID: 3008555867895297053, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
+      propertyPath: attackSpeed
+      value: 15
+      objectReference: {fileID: 0}
     - target: {fileID: 3008555867895297053, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: rangeAttack
       value: 
