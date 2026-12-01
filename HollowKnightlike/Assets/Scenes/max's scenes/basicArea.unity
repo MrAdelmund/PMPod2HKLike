@@ -19124,7 +19124,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 411358186584901094, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: attackRange
-      value: 3
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 746884817922235492, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: m_Name
