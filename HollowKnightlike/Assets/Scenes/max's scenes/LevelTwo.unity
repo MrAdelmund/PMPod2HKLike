@@ -2913,7 +2913,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5195133126937183468, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6
+      value: 0.94
       objectReference: {fileID: 0}
     - target: {fileID: 5195133126937183468, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2946,6 +2946,10 @@ PrefabInstance:
     - target: {fileID: 5195133126937183468, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5447132752229736734, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
+      propertyPath: time_to_wait
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6477743156205354402, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_Name
@@ -20473,7 +20477,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
   attackDamage: 1
-  attackRange: 1
+  attackRange: 2
   attackCooldown: 0.3
   attackPoint: {fileID: 457992246}
   enemyLayers:
@@ -36140,7 +36144,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5195133126937183468, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6
+      value: 14.5
       objectReference: {fileID: 0}
     - target: {fileID: 5195133126937183468, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_LocalPosition.z
@@ -36173,6 +36177,10 @@ PrefabInstance:
     - target: {fileID: 5195133126937183468, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5447132752229736734, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
+      propertyPath: time_to_wait
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6477743156205354402, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_Name
