@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BossHealth : MonoBehaviour
 {
@@ -20,6 +21,8 @@ public class BossHealth : MonoBehaviour
         if (currentHP <= 0)
         {
             Destroy(gameObject);
+            SceneManager.LoadScene(8);
+
         }
     }
     private void OnTriggerEnter2D(Collider2D collision)
@@ -33,6 +36,7 @@ public class BossHealth : MonoBehaviour
             {
                 Debug.Log("Enemy Down!");
                 Destroy(gameObject);
+                SceneManager.LoadScene(8);
             }
 
         }
