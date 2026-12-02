@@ -6639,17 +6639,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &771839595 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 7844151290450873690, guid: c9c9468bd830a1845a2bf39f0c2bc217, type: 3}
-  m_PrefabInstance: {fileID: 4619488452250605443}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &787248842
 GameObject:
   m_ObjectHideFlags: 0
@@ -8025,17 +8014,6 @@ Transform:
   - {fileID: 1684083339}
   m_Father: {fileID: 1918726065}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &925571889 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2728236669918756517, guid: c9c9468bd830a1845a2bf39f0c2bc217, type: 3}
-  m_PrefabInstance: {fileID: 4619488452250605443}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &934075344
 GameObject:
   m_ObjectHideFlags: 0
@@ -19240,11 +19218,11 @@ PrefabInstance:
     - target: {fileID: 6380606228759213734, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: ImageHealth2
       value: 
-      objectReference: {fileID: 925571889}
+      objectReference: {fileID: 0}
     - target: {fileID: 6380606228759213734, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: ImageHealth3
       value: 
-      objectReference: {fileID: 771839595}
+      objectReference: {fileID: 0}
     - target: {fileID: 7806568176828887342, guid: 9261066f9a3fdde44b7251c322ca6234, type: 3}
       propertyPath: m_LocalPosition.x
       value: -15.7
@@ -19440,7 +19418,9 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4623519584285622423, guid: c9c9468bd830a1845a2bf39f0c2bc217, type: 3}
+    - {fileID: 4796771483838113821, guid: c9c9468bd830a1845a2bf39f0c2bc217, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5298496080181875091, guid: c9c9468bd830a1845a2bf39f0c2bc217, type: 3}
