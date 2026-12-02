@@ -33,11 +33,11 @@ public class BossChase : MonoBehaviour
     {
         Vector2 direction = ((Vector2)player.position - (Vector2)transform.position).normalized;
         float distance = Vector2.Distance(transform.position, player.position);
-        if (direction.x > 0)
+        if (direction.x < 0)
         {
             transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
         }
-        else if (direction.x < 0)
+        else if (direction.x > 0)
         {
             transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
         }
@@ -49,19 +49,8 @@ public class BossChase : MonoBehaviour
         if (rb2d != null && anim != null)
         {
             // Check if horizontal movement is happening
-            bool isMovingVerticle = Mathf.Abs(rb2d.linearVelocity.y) > 0.01f;
-            bool isMovingHorizontal = Mathf.Abs(rb2d.linearVelocity.x) > 0.01f; ;
-            if (isMovingVerticle || isMovingHorizontal)
-            {
-                anim.SetBool("Walking", true);
-            }
-            else
-            {
-                anim.SetBool("Walking", false);
-            }
-
-            
-
+            bool isMoving = ai.velocity.sqrMagnitude > 0.01f;
+            anim.SetBool("Walking", isMoving);
         }
 
     }

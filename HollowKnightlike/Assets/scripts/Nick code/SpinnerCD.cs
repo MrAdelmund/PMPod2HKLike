@@ -40,7 +40,7 @@ public class SpinnerCD : MonoBehaviour
         }
     }
     private float ShotCooldown;
-    public float attackSpeed = 5f;
+    public float attackSpeed = 15f;
     public GameObject Spinner;
     public GameObject rangeAttack;
     public void OnRangedAttack()

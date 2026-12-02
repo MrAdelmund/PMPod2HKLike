@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class BossHealth : MonoBehaviour
 {
-    public float maxHP;
-    public float currentHP;
+    public float maxHP = 10f;
+    public float currentHP = 10f;
     public BossHealthBar HPbar;
 
     void Start()

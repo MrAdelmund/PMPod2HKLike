@@ -6,7 +6,6 @@ public class BossAttack : MonoBehaviour
     public GameObject bullet;
     public Transform firePoint;
     GameObject player;
-    public float shotTime = 0;
     float timer = 0;
     float windTimer = 0;
     private Rigidbody2D rb2d;
@@ -15,7 +14,8 @@ public class BossAttack : MonoBehaviour
 
     [Header("Attack Settings")]
     public float bulletSpeed = 0f;
-    public float attackTime = 1f;
+    public float attackTime = 1;
+    public float shotTime = .3f;
     public float windupTime = .1f;
     public float shootTriggerDistance = 5;
 
