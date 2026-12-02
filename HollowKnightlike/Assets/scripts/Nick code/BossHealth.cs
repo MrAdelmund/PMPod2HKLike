@@ -1,0 +1,41 @@
+using UnityEngine;
+
+public class BossHealth : MonoBehaviour
+{
+    public float maxHP;
+    public float currentHP;
+    public BossHealthBar HPbar;
+
+    void Start()
+    {
+        currentHP = maxHP;
+        HPbar.Setmaxhealth(maxHP);
+    }
+
+    public void TakeDamage(int damage)
+    {
+        currentHP -= damage;
+        HPbar.Sethealth(currentHP);
+
+        if (currentHP <= 0)
+        {
+            Destroy(gameObject);
+        }
+    }
+    private void OnTriggerEnter2D(Collider2D collision)
+
+    {
+        if (collision.gameObject.tag == "Spinner")
+        {
+            Debug.Log("Enemy was shot!");
+            currentHP -= 2;
+            if (currentHP <= 0)
+            {
+                Debug.Log("Enemy Down!");
+                Destroy(gameObject);
+            }
+
+        }
+
+    }
+}

@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class PlayersHealth : MonoBehaviour
 {
     [Header("Variables")]
-    private int playerHealth;
+    public int playerHealth = 3;
     public float ydeath = -40f;
 
     [Header("Vector2 (Cordinates)")]
@@ -25,7 +25,7 @@ public class PlayersHealth : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        playerHealth = 9;
+        
     }
 
     public void Update()
@@ -34,13 +34,13 @@ public class PlayersHealth : MonoBehaviour
         {
             playerHealth = 0;
         }
-        if (playerHealth == 0)
+        if (playerHealth <= 0)
         {
+            Scene currentScene = SceneManager.GetActiveScene();
+            SceneManager.LoadScene(currentScene.name);
             ImageHealth1.sprite = Health0;
             ImageHealth2.sprite = Health0;
             ImageHealth3.sprite = Health0;
-            Scene currentScene = SceneManager.GetActiveScene();
-            SceneManager.LoadScene(currentScene.name);
             transform.position = customCoordinates;
             Debug.Log("Player has died");
         }
@@ -56,8 +56,9 @@ public class PlayersHealth : MonoBehaviour
         {
             playerHealth-=2;
         }
+
+        //used to change the ui
         if (playerHealth == 9)
-            if (playerHealth == 9)
         {
             ImageHealth3.sprite = HealthFull;
         }
