@@ -52,7 +52,12 @@ public class PlayersHealth : MonoBehaviour
         {
             playerHealth--;
         }
+        if (collision.gameObject.CompareTag("MoreEnemy"))
+        {
+            playerHealth-=2;
+        }
         if (playerHealth == 9)
+            if (playerHealth == 9)
         {
             ImageHealth3.sprite = HealthFull;
         }
