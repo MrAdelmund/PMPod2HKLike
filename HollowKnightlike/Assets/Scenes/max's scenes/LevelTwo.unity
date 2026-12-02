@@ -40078,8 +40078,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShoot
   bullet: {fileID: 2080146028}
   bulletSpeed: 0
+  enemyhealth: 1
   attackTime: 1.5
   windupTime: 0.5
+  shotTime: 0
   shootTriggerDistance: 2
   firePoint: {fileID: 382220992}
   anim: {fileID: 2147312628}
