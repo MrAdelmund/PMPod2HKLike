@@ -7602,7 +7602,7 @@ GameObject:
   - component: {fileID: 457992247}
   m_Layer: 0
   m_Name: attackPos
-  m_TagString: Untagged
+  m_TagString: Hit
   m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -35834,7 +35834,7 @@ GameObject:
   - component: {fileID: 2080146029}
   m_Layer: 4
   m_Name: Hit
-  m_TagString: Untagged
+  m_TagString: enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -35970,8 +35970,8 @@ Transform:
   m_GameObject: {fileID: 2080146028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 180.35, y: 11.18, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 180.693, y: 11.6115, z: 0}
+  m_LocalScale: {x: 1.6858355, y: 1.8629, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -37455,10 +37455,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyShoot
   bullet: {fileID: 2080146028}
   bulletSpeed: 0
-  attackTime: 0.5
+  enemyhealth: 1
+  attackTime: 3
   windupTime: 0.1
-  shotTime: 3
-  shootTriggerDistance: 2
+  shotTime: 0.2
+  shootTriggerDistance: 3
   firePoint: {fileID: 382220992}
   anim: {fileID: 2147312628}
 --- !u!114 &2147312624

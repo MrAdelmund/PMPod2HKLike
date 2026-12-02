@@ -7,20 +7,19 @@ public class EnemyShoot : MonoBehaviour
     public GameObject bullet;
    
     public float bulletSpeed = 0f;
+    public int enemyhealth = 1;
     public float attackTime = 1f;
     public float windupTime = .1f;
 
-    public float shotTime = 3f;
+    public float shotTime = 0;
     GameObject player;
     float timer = 0;
     float windTimer = 0;
-    float shotTimer = 0;
 
     public float shootTriggerDistance = 5;
     public Transform firePoint;
     private Rigidbody2D rb2d;
     public Animator anim;
-    bool isWinding = false;
     bool hasShot = false;
 
     void Start()
@@ -54,7 +53,7 @@ public class EnemyShoot : MonoBehaviour
                 anim.SetBool("Attacking", true);
 
                 timer += Time.deltaTime;
-                if (timer > attackTime)
+                if (timer >= shotTime && !hasShot )
                 {
 
                         //spawns bullet/"hit and destroys it after
@@ -63,14 +62,17 @@ public class EnemyShoot : MonoBehaviour
                         playerDistance.Normalize();
                         shot.GetComponent<Rigidbody2D>().linearVelocity = playerDistance * bulletSpeed;
                         Destroy(shot, .1f);
-                        shotTimer += Time.deltaTime;
+                        hasShot = true;
+                }
 
+                if (timer >= attackTime)
+                {
                     //resets timers so attack can restart
                     anim.SetBool("Attacking", false);
                     timer = 0;
                     windTimer = 0;
+                    hasShot = false;
                 }
-
             }
         }
         else
@@ -85,7 +87,7 @@ public class EnemyShoot : MonoBehaviour
             hasShot = false;
         }
 
-    }     
-
+    }
     
+
 }
