@@ -145,7 +145,7 @@ Transform:
   m_GameObject: {fileID: 62451694}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -93.8063, y: 14.23877, z: -2}
+  m_LocalPosition: {x: -122.2, y: 14.23877, z: -2}
   m_LocalScale: {x: 1, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3793,7 +3793,7 @@ Transform:
   m_GameObject: {fileID: 891509863}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -78.44, y: 20.53, z: -2}
+  m_LocalPosition: {x: -135.12, y: 12.410002, z: -2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4305,7 +4305,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -42, y: 149}
+  m_AnchoredPosition: {x: -43, y: 149}
   m_SizeDelta: {x: 244.7713, y: 59.9492}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &939858935
@@ -4328,7 +4328,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: UNIMPLOYED Simulater
+  m_text: UNEMPLOYED Simulater
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 79459efec17a4d00a321bdcc27bbc385, type: 2}
@@ -4394,7 +4394,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -80.6803, w: 0}
+  m_margin: {x: 0, y: 0, z: -98.34357, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -7282,7 +7282,7 @@ Transform:
   m_GameObject: {fileID: 1844097584}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -72.82, y: 20.32, z: -2}
+  m_LocalPosition: {x: -129.5, y: 12.2, z: -2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8540,7 +8540,7 @@ SceneRoots:
   - {fileID: 1626106961}
   - {fileID: 1296839137}
   - {fileID: 1795026711}
-  - {fileID: 1043198609}
   - {fileID: 209498532}
+  - {fileID: 1043198609}
   - {fileID: 2095437498}
   - {fileID: 899931843}
