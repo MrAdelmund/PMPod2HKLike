@@ -9,11 +9,14 @@ public class GuardEnemyHealth : MonoBehaviour
 
     [Header("Animator")]
     public Animator TEenemyAnim;
+    private Rigidbody2D rb2d;
+    public Animator anim;
 
 
     public void Start()
     {
-
+        rb2d = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
         health = 3;
     }
     [Header("Variables")]
@@ -42,10 +45,12 @@ public class GuardEnemyHealth : MonoBehaviour
     public void AttackStart()
     {
         isInvulnerable = false;
+        anim.SetBool("Invulnerable", false);
     }
     public void AttackEnd()
     {
         isInvulnerable = true;
+        anim.SetBool("Invulnerable", true);
     }
 
     public void TakeDamage(int damage)

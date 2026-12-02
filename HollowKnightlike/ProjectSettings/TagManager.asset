@@ -8,6 +8,7 @@ TagManager:
   - Level1Win
   - Spinner
   - Hit
+  - MoreEnemy
   layers:
   - Default
   - TransparentFX
