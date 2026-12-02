@@ -2,21 +2,23 @@ using UnityEngine;
 
 public class BossAttack : MonoBehaviour
 {
+    [Header("Attack Reference")]
     public GameObject bullet;
+    public Transform firePoint;
+    GameObject player;
+    public float shotTime = 0;
+    float timer = 0;
+    float windTimer = 0;
+    private Rigidbody2D rb2d;
+    public Animator anim;
 
+
+    [Header("Attack Settings")]
     public float bulletSpeed = 0f;
     public float attackTime = 1f;
     public float windupTime = .1f;
-
-    public float shotTime = 0;
-    GameObject player;
-    float timer = 0;
-    float windTimer = 0;
-
     public float shootTriggerDistance = 5;
-    public Transform firePoint;
-    private Rigidbody2D rb2d;
-    public Animator anim;
+
     bool hasShot = false;
 
     void Start()
@@ -33,7 +35,6 @@ public class BossAttack : MonoBehaviour
 
         if (playerDistance.magnitude < shootTriggerDistance)
         {
-            //THE PLAYER IS CLOSE, GET 'EM
 
             anim.SetBool("Idle", false);
 
