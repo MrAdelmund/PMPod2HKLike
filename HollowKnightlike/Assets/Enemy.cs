@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
+    //Enemies are Layer Water and tagged as enemy , case sensitive
     public int health = 3;
 
     public void TakeDamage(int damage)

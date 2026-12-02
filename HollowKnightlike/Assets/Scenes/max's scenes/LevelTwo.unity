@@ -2920,11 +2920,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6477743156205354402, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_Layer
-      value: 0
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6477743156205354402, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_TagString
-      value: Untagged
+      value: enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -36062,11 +36062,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6477743156205354402, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_Layer
-      value: 0
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6477743156205354402, guid: e93b305a0f3f27a489992490ea4553f6, type: 3}
       propertyPath: m_TagString
-      value: Untagged
+      value: enemy
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
