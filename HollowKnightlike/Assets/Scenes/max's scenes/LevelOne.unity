@@ -14856,7 +14856,6 @@ RectTransform:
   m_Children:
   - {fileID: 443010651}
   - {fileID: 2078752375}
-  - {fileID: 1704739418}
   - {fileID: 1105982303}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -29196,7 +29195,7 @@ Transform:
   m_GameObject: {fileID: 1210521622}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -23.48, y: 4.46, z: 0}
+  m_LocalPosition: {x: -5.1800003, y: -1.94, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -29205,7 +29204,7 @@ Transform:
   - {fileID: 674034750}
   - {fileID: 2100105582}
   - {fileID: 2122384045}
-  m_Father: {fileID: 2054856455}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1210521624
 MonoBehaviour:
@@ -29286,12 +29285,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c29e60577df3d564489098604fce640f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersHealth
-  playerHealth: 3
+  playerHealth: 6
   ydeath: -40
   customCoordinates: {x: -15, y: -4}
   ImageHealth1: {fileID: 443010652}
   ImageHealth2: {fileID: 2078752376}
-  ImageHealth3: {fileID: 1704739419}
+  ImageHealth3: {fileID: 0}
   HealthFull: {fileID: 4197606196651542819, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
   Health2: {fileID: 6818433322602508778, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
   Health1: {fileID: 5976427193542175618, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
@@ -39135,81 +39134,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!1 &1704739417
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1704739418}
-  - component: {fileID: 1704739420}
-  - component: {fileID: 1704739419}
-  m_Layer: 5
-  m_Name: Health3
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1704739418
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1704739417}
-  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 623475217}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 316.2, y: -68}
-  m_SizeDelta: {x: 100, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1704739419
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1704739417}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 4197606196651542819, guid: 1a7bac5019ececf498fb86122905b236, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &1704739420
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1704739417}
-  m_CullTransparentMesh: 1
 --- !u!1 &1714377460
 GameObject:
   m_ObjectHideFlags: 0
@@ -46136,7 +46060,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1743854975}
-  - {fileID: 1210521623}
   - {fileID: 1592212203}
   - {fileID: 506380479}
   - {fileID: 41679770}
@@ -49314,6 +49237,7 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1616186918}
+  - {fileID: 1210521623}
   - {fileID: 2054856455}
   - {fileID: 1571525295}
   - {fileID: 954957028}
