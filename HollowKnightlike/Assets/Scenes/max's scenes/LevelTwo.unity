@@ -21098,7 +21098,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c29e60577df3d564489098604fce640f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayersHealth
-  playerHealth: 3
+  playerHealth: 9
   ydeath: -40
   customCoordinates: {x: -15, y: -4}
   ImageHealth1: {fileID: 1114880560}
